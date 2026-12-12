@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>符文防线 — Rune Defense</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <button class="brand" id="brandButton" aria-label="返回主菜单">
+        <span class="brand-mark">R</span>
+        <span>
+          <strong>符文防线</strong>
+          <small>RUNE DEFENSE</small>
+        </span>
+      </button>
+      <nav class="main-nav" aria-label="主导航">
+        <button class="nav-item active" data-view="battle">对战</button>
+        <button class="nav-item" data-view="cards">卡牌库</button>
+        <button class="nav-item" data-view="deck">卡组</button>
+        <button class="nav-item" data-view="campaign">战役</button>
+      </nav>
+      <div class="player">
+        <div class="rank">钻石 III</div>
+        <button class="avatar" aria-label="玩家资料">指</button>
+      </div>
+    </header>
+
+    <main id="app"></main>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
